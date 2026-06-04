@@ -40,30 +40,39 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `2`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+I have selected scenario 2 (working for a Canadian national political party during a federal election). So, the purpose of my survey is to get a better understanding of what voters want from my party and my party's leader. In other words: I want to gain an understanding of the priorities, concerns, and expectations of Canadian voters in the light of the approaching federal election.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population: eligible Canadian voters (who are, of course, 18 years and older).
+
+Sampling frame: it would consist of eligible Canadian voters, reachable through online survey panels, phone databases, voter-contact lists, and perhaps even social media. It should cover all provinces and territories.
+
+Sampling units: primary sampling units are eligible voters. I'd need to record demographic characteristics to ensure representation, for instance, region, age, gender, ethnicity, language, education level, urban vs. rural residence, etc. 
+
+Sampling strategy: the most appropriate approach here would be a stratified random sampling approach. I'd divide the population into certain key strata (for example, province/territory, age, gender, urban/rural). I select respondents randomly within each stratum, in proportion to their share of the voting population. This way, I produce a representative sample and I ensure to minimize risks of over- or underrepresenting important voter groups/strata.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+Q1: How likely are you to vote in the upcoming federal election? (answer from very likely tot very unlikely)
+
+Q2: How satisfied are you with the current direction Canada is heading to? (answer from very satisfied to very dissatisfied)
+
+Q3: Which issue is most important to you in determining what party you will be voting for? (give a list of 5 to 10 topics, but also an option of "other" where the participant can specify)
+
+Q4: Which quality is in your view most important in a federal party leader? (idem to above question but then for quality, and also an "other" option)
+
+Q5: How would you rate the current party leader? (answer from very favourable to very unfavourable)
+
+Q6: Compared with other political parties, how confident do you feel about this party's ability to govern effectively? (answer to very confident to very unconfident)
+
+Q7: What would make you more likely to support this party? (give a list of key issues the party is focusing on, and also give an "other, please specify" option)
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +80,44 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type
+Stratified probability sample by province and census metropolitan area. One household member aged 15 or older was randomly selected. Volunteers completed a long interview. Non-volunteers were randomly assigned to either a long or short interview.
+
+2. Sample size
+Approximately 50,000 units were sampled. About 40,000 invitation letters were sent, and roughly 24,000 completed questionnaires were expected.
+
+3. Target population
+Persons aged 15 years and older living in the ten Canadian provinces. Full-time residents of institutions were excluded.
+
+4. Sampling frame
+A frame combining landline and cellular telephone numbers from Census and administrative sources with Statistics Canada’s dwelling frame. Records linked telephone numbers to residential addresses.
+
+5. Survey mode(s) 
+Data were collected through an electronic questionnaire (online) or Computer-Assisted Telephone Interviewing (CATI). Interviews were available in English and French, and proxy responses were not permitted.
+
+6. Timeline
+Data collection occurred from September 4, 2018, to December 28, 2018 (approximately four months).
+
+7. Response rate
+Overall response rate is 41.9%.
+
+8. Weights
+Survey weights were applied to account for selection probabilities, non-response, and the sub-sampling of non-volunteers. Final weights were adjusted to align with population income distributions.
+
+9. Data processing
+Data were processed using Statistics Canada’s standardized survey processing system. Automated and manual edits were conducted to check consistency, questionnaire flow, family relationships, and valid response ranges.
+
+10. Cleaning, imputation, etc
+Missing data were primarily handled using donor (nearest-neighbour) imputation, where missing values were filled using similar respondents. Mean imputation was used when suitable donor records were unavailable.
+
+11. Sources of error
+Potential errors include coverage error, non-response error, response error, and processing error. Households without telephone access were excluded, and survey estimates were weighted to reduce resulting bias.
+
+12. Limitations, known biases, etc
+Non-response bias remains a concern despite weighting adjustments. Administrative data on household characteristics were used to improve non-response adjustments and reduce bias.
+
+13. Link to documentation and any additional sources used
+I have used the following link to answer the question: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
 ```
 
 ## Rubric
